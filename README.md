@@ -32,15 +32,14 @@ No score increase is guaranteed. Real scores are calculated by the bureaus using
 
 ## Guided tour with Credit Buddy
 
-| 1. Welcome | 2. Practice score |
-|---|---|
-| ![Welcome](screenshots/tour-1.png) | ![Practice score](screenshots/tour-2.png) |
-| **3. Daily quests** | **4. Activity heatmap** |
-| ![Daily quests](screenshots/tour-3.png) | ![Heatmap](screenshots/tour-4.png) |
-| **5. Goals** | **6. What-if simulator** |
-| ![Goals](screenshots/tour-5.png) | ![Simulator](screenshots/tour-6.png) |
-| **7. Ask Credit Buddy** | **8. Ready to start** |
-| ![Chat](screenshots/tour-7.png) | ![Ready](screenshots/tour-8.png) |
+![Step 1](screenshots/tour-1.jpeg)
+![Step 2](screenshots/tour-2.jpeg)
+![Step 3](screenshots/tour-3.jpeg)
+![Step 4](screenshots/tour-4.jpeg)
+![Step 5](screenshots/tour-5.jpeg)
+![Step 6](screenshots/tour-6.jpeg)
+![Step 7](screenshots/tour-7.jpeg)
+![Step 8](screenshots/tour-8.jpeg)
 
 ## Architecture
 ```mermaid
