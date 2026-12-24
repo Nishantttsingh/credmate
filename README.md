@@ -1,6 +1,9 @@
 # 🐿️ CredMate
 
 **Build better credit. One habit at a time.**
+## 🚀 [Try the live demo](https://credmate.onrender.com/)
+
+> Free hosting: the first load may take about a minute. Sample data only, shared by all visitors.
 
 A gamified credit-health web app for Indian users, with an animated guide called Credit Buddy.
 
