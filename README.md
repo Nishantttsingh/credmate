@@ -7,7 +7,7 @@
 
 A gamified credit-health web app for Indian users, with an animated guide called Credit Buddy.
 
-`React + TypeScript` · `Flask` · `PostgreSQL` · `Framer Motion` · `Gemini (optional)`
+`React + TypeScript` · `Flask` · `PostgreSQL` · `Framer Motion` · `Gemini `
 
 > Educational prototype with sample data. It does not connect to CIBIL or any bureau, and its score is simulated.
 
